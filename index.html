@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bali Q_TA Privacy Policy</title>
+    <meta
+      name="description"
+      content="Privacy Policy untuk aplikasi Bali Q_TA, platform ujian online sekolah dengan fitur akun, ujian, hasil, dan proctoring."
+    />
+    <meta property="og:title" content="Bali Q_TA Privacy Policy" />
+    <meta
+      property="og:description"
+      content="Kebijakan privasi resmi untuk pengguna aplikasi ujian online Bali Q_TA."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#187a4c" />
+    <link rel="icon" href="./assets/qta-mark.svg" type="image/svg+xml" />
+    <style>
+      :root {
+        --bg: #f6f8f3;
+        --surface: #ffffff;
+        --ink: #172018;
+        --muted: #5f6b60;
+        --line: #dfe7dc;
+        --brand: #187a4c;
+        --brand-2: #4db956;
+        --accent: #0b5fff;
+        --warning: #d97706;
+        --danger: #dc2626;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--bg);
+      }
+
+      a {
+        color: var(--brand);
+      }
+
+      .shell {
+        width: min(1040px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: rgba(246, 248, 243, 0.9);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(223, 231, 220, 0.86);
+      }
+
+      .nav {
+        min-height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        color: var(--ink);
+        text-decoration: none;
+        font-weight: 800;
+      }
+
+      .brand img {
+        width: 42px;
+        height: 42px;
+      }
+
+      .navlinks {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        font-size: 0.95rem;
+      }
+
+      .navlinks a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      .navlinks a:hover {
+        color: var(--brand);
+      }
+
+      .hero {
+        padding: 68px 0 42px;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 340px;
+        gap: 42px;
+        align-items: start;
+      }
+
+      .eyebrow {
+        margin: 0 0 14px;
+        color: var(--brand);
+        font-weight: 800;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.6rem, 6vw, 5rem);
+        line-height: 1;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        margin: 20px 0 0;
+        color: var(--muted);
+        font-size: clamp(1.08rem, 2.4vw, 1.22rem);
+        line-height: 1.7;
+      }
+
+      .summary {
+        background: #ffffff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+        box-shadow: 0 24px 70px rgba(26, 46, 31, 0.12);
+      }
+
+      .summary img {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 16px;
+      }
+
+      .summary h2 {
+        font-size: 1.35rem;
+      }
+
+      .summary dl {
+        margin: 14px 0 0;
+      }
+
+      .summary dt {
+        color: var(--muted);
+        font-size: 0.88rem;
+        margin-top: 14px;
+      }
+
+      .summary dd {
+        margin: 4px 0 0;
+        font-weight: 800;
+      }
+
+      .button-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 800;
+        line-height: 1;
+        color: #ffffff;
+        background: var(--brand);
+      }
+
+      .button.secondary {
+        background: #ffffff;
+        color: var(--brand);
+        border: 1px solid #b8d9c3;
+      }
+
+      section.policy-section {
+        padding: 48px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .section-title {
+        max-width: 780px;
+        margin-bottom: 24px;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: clamp(1.8rem, 4vw, 2.7rem);
+        line-height: 1.08;
+        letter-spacing: 0;
+      }
+
+      h3 {
+        margin: 0 0 10px;
+        font-size: 1.15rem;
+      }
+
+      .section-title p,
+      .card p,
+      .card li {
+        color: var(--muted);
+        line-height: 1.68;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .grid.three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 22px;
+      }
+
+      .card ul,
+      .card ol {
+        margin: 10px 0 0;
+        padding-left: 20px;
+      }
+
+      .notice {
+        margin-top: 16px;
+        border-left: 5px solid var(--warning);
+        background: #fff8eb;
+        color: #6f4a00;
+        padding: 16px 18px;
+        border-radius: 8px;
+        line-height: 1.65;
+      }
+
+      .english {
+        background: #172018;
+        color: #f8fbf6;
+      }
+
+      .english .section-title p,
+      .english .card p,
+      .english .card li {
+        color: #c8d5c6;
+      }
+
+      .english .card {
+        background: rgba(255, 255, 255, 0.06);
+        border-color: rgba(255, 255, 255, 0.18);
+      }
+
+      .english a {
+        color: #9fe6b0;
+      }
+
+      footer {
+        padding: 30px 0 44px;
+        color: var(--muted);
+      }
+
+      @media (max-width: 900px) {
+        .hero-grid,
+        .grid,
+        .grid.three {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .shell {
+          width: min(100% - 24px, 1040px);
+        }
+
+        .navlinks {
+          display: none;
+        }
+
+        .hero {
+          padding-top: 44px;
+        }
+
+        .button {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="shell nav" aria-label="Navigasi privacy policy">
+        <a class="brand" href="#top">
+          <img src="./assets/qta-mark.svg" alt="" />
+          <span>Bali Q_TA Privacy</span>
+        </a>
+        <div class="navlinks">
+          <a href="#data">Data</a>
+          <a href="#penggunaan">Penggunaan</a>
+          <a href="#hak">Hak Pengguna</a>
+          <a href="#english">English</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="shell hero-grid">
+          <div>
+            <p class="eyebrow">Kebijakan Privasi Aplikasi</p>
+            <h1>Privacy Policy Bali Q_TA</h1>
+            <p class="lead">
+              Kebijakan ini menjelaskan bagaimana Bali Q_TA mengumpulkan, menggunakan,
+              menyimpan, dan melindungi data saat aplikasi digunakan untuk login, pengelolaan
+              ujian, pengerjaan soal, hasil ujian, dan monitoring sesi ujian.
+            </p>
+            <div class="button-row">
+              <a class="button" href="mailto:rifkirusdisatmaputra@gmail.com?subject=Privacy%20Bali%20Q_TA">Kontak Privacy</a>
+              <a class="button secondary" href="https://cendrawati-ventures.github.io/qta-support/">Support URL</a>
+            </div>
+          </div>
+
+          <aside class="summary" aria-label="Ringkasan kebijakan">
+            <img src="./assets/qta-mark.svg" alt="" />
+            <h2>Ringkasan</h2>
+            <dl>
+              <dt>Aplikasi</dt>
+              <dd>Bali Q_TA</dd>
+              <dt>Developer/Entity</dt>
+              <dd>Rifki Rusdi Satma Putra</dd>
+              <dt>Privacy contact</dt>
+              <dd><a href="mailto:rifkirusdisatmaputra@gmail.com">rifkirusdisatmaputra@gmail.com</a></dd>
+              <dt>Last updated</dt>
+              <dd>17 Mei 2026</dd>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section class="policy-section" id="data">
+        <div class="shell">
+          <div class="section-title">
+            <h2>Data yang dikumpulkan</h2>
+            <p>
+              Data yang diproses bergantung pada role pengguna, fitur yang diaktifkan sekolah,
+              dan aktivitas selama sesi ujian.
+            </p>
+          </div>
+
+          <div class="grid three">
+            <article class="card">
+              <h3>Data akun dan identitas</h3>
+              <ul>
+                <li>Username, nama, email jika tersedia, user ID, dan role.</li>
+                <li>Kelas, nomor absen, institusi/sekolah, dan relasi kelas siswa.</li>
+                <li>Token sesi login untuk menjaga akses aplikasi tetap aman.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Data ujian</h3>
+              <ul>
+                <li>Daftar ujian, mata pelajaran, soal, pilihan jawaban, dan jadwal.</li>
+                <li>Attempt, jawaban, waktu mulai, waktu submit, status pengerjaan, nilai, dan risk level.</li>
+                <li>Data autosave dan antrean sinkronisasi saat koneksi tidak stabil.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Data monitoring dan perangkat</h3>
+              <ul>
+                <li>Status precheck, kamera, mikrofon, dan stream saat proctoring aktif.</li>
+                <li>Event keamanan seperti app background, idle, noise, atau aktivitas mencurigakan lain.</li>
+                <li>Versi aplikasi, model perangkat, sistem operasi, koneksi, log teknis, error, dan crash.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="policy-section" id="penggunaan">
+        <div class="shell">
+          <div class="section-title">
+            <h2>Cara data digunakan</h2>
+            <p>
+              Bali Q_TA menggunakan data untuk menjalankan layanan ujian sekolah dan menjaga
+              integritas sesi ujian.
+            </p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <h3>Tujuan pemrosesan</h3>
+              <ul>
+                <li>Menyediakan login, autentikasi, dan akses berdasarkan role.</li>
+                <li>Menampilkan ujian sesuai kelas, jadwal, dan pengaturan admin.</li>
+                <li>Menyimpan jawaban, memproses submit, menampilkan nilai, dan mendukung audit hasil.</li>
+                <li>Menjalankan monitoring ujian, precheck kamera/mikrofon, dan kontrol integritas.</li>
+                <li>Mendeteksi penyalahgunaan, memperbaiki bug, dan menjaga stabilitas layanan.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Kamera dan mikrofon</h3>
+              <p>
+                Kamera dan mikrofon digunakan untuk precheck serta proctoring hanya saat fitur
+                monitoring ujian aktif. Akses perangkat bergantung pada izin yang diberikan pengguna
+                dan konfigurasi sekolah/admin.
+              </p>
+              <p>
+                Jika izin kamera atau mikrofon ditolak, sebagian fitur pengawasan atau akses ujian
+                yang membutuhkan monitoring dapat tidak berjalan.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="policy-section">
+        <div class="shell">
+          <div class="section-title">
+            <h2>Pihak ketiga, retensi, dan keamanan</h2>
+          </div>
+
+          <div class="grid three">
+            <article class="card">
+              <h3>Pihak ketiga</h3>
+              <p>
+                Kami tidak menjual data pribadi. Data dapat diproses oleh penyedia layanan yang
+                membantu operasional aplikasi, seperti penyedia komunikasi realtime untuk proctoring,
+                layanan cloud/database, crash reporting, atau infrastruktur teknis.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Retensi data</h3>
+              <p>
+                Data disimpan selama diperlukan untuk menyediakan layanan, menjaga integritas ujian,
+                memenuhi kebutuhan audit sekolah, menyelesaikan sengketa, mencegah fraud, atau memenuhi
+                kewajiban hukum. Data yang tidak lagi diperlukan akan dihapus atau dianonimkan.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Keamanan</h3>
+              <p>
+                Kami menerapkan kontrol keamanan yang wajar, termasuk pembatasan akses berbasis role,
+                autentikasi, penyimpanan token secara aman di perangkat, dan transmisi data melalui
+                koneksi aman saat tersedia.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="policy-section" id="hak">
+        <div class="shell">
+          <div class="section-title">
+            <h2>Hak pengguna dan penghapusan akun</h2>
+            <p>
+              Akun Bali Q_TA umumnya dibuat atau dikelola oleh sekolah/admin, bukan pendaftaran publik
+              mandiri. Permintaan data dapat membutuhkan verifikasi identitas.
+            </p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <h3>Permintaan pengguna</h3>
+              <ul>
+                <li>Meminta akses, koreksi, pembatasan, atau penghapusan data pribadi.</li>
+                <li>Meminta informasi tentang data yang diproses selama penggunaan aplikasi.</li>
+                <li>Menghubungi pihak sekolah/admin untuk koreksi data akademik, kelas, jadwal, atau hasil ujian.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3>Cara meminta penghapusan akun</h3>
+              <ol>
+                <li>Kirim email ke <a href="mailto:rifkirusdisatmaputra@gmail.com">rifkirusdisatmaputra@gmail.com</a>.</li>
+                <li>Gunakan subjek: <strong>Account Deletion Request - Bali Q_TA</strong>.</li>
+                <li>Sertakan username/email, nama lengkap, kelas, dan institusi/sekolah.</li>
+              </ol>
+              <p>
+                Permintaan valid diproses maksimal 7 hari kerja setelah verifikasi. Sebagian data dapat
+                tetap disimpan jika diperlukan untuk kewajiban hukum, keamanan, audit, pencegahan fraud,
+                atau penyelesaian sengketa.
+              </p>
+            </article>
+          </div>
+
+          <div class="notice">
+            Jika pengguna adalah siswa di bawah umur, permintaan terkait data sebaiknya dilakukan oleh
+            orang tua/wali atau melalui pihak sekolah/admin yang berwenang.
+          </div>
+        </div>
+      </section>
+
+      <section class="policy-section english" id="english">
+        <div class="shell">
+          <div class="section-title">
+            <h2>English Summary</h2>
+            <p>
+              This section provides a concise English version for App Store review and international users.
+            </p>
+          </div>
+
+          <div class="grid">
+            <article class="card">
+              <h3>Information We Process</h3>
+              <p>
+                Bali Q_TA may process account information, student/class information, exam session data,
+                answers, results, proctoring status, camera/microphone streams when monitoring is enabled,
+                anti-cheat events, device information, network diagnostics, logs, errors, and crash data.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>How We Use Information</h3>
+              <p>
+                We use information to provide login, role-based access, exam delivery, answer saving,
+                result processing, proctoring, exam integrity controls, troubleshooting, security,
+                service reliability, and compliance with applicable requirements.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Sharing and Retention</h3>
+              <p>
+                We do not sell personal data. Limited data may be processed by service providers that
+                support realtime communication, cloud infrastructure, diagnostics, or app operations.
+                Data is retained only as long as needed for service, exam integrity, audit, legal,
+                security, fraud prevention, or dispute purposes.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Contact and Deletion</h3>
+              <p>
+                To request access, correction, restriction, or deletion, contact
+                <a href="mailto:rifkirusdisatmaputra@gmail.com">rifkirusdisatmaputra@gmail.com</a>.
+                Use the subject <strong>Account Deletion Request - Bali Q_TA</strong> and include your
+                username/email, full name, class, and school/institution.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell">
+        <p>
+          Bali Q_TA Privacy Policy - Developer/Entity: Rifki Rusdi Satma Putra.
+          Marketing URL:
+          <a href="https://cendrawati-ventures.github.io/qta-marketing/">qta-marketing</a>.
+          Support URL:
+          <a href="https://cendrawati-ventures.github.io/qta-support/">qta-support</a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
